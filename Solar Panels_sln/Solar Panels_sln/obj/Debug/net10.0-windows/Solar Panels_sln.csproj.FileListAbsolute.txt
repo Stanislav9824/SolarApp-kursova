@@ -1,0 +1,21 @@
+C:\C#\Solar Panels_sln\Solar Panels_sln\bin\Debug\net10.0-windows\Solar Panels_sln.exe
+C:\C#\Solar Panels_sln\Solar Panels_sln\bin\Debug\net10.0-windows\Solar Panels_sln.deps.json
+C:\C#\Solar Panels_sln\Solar Panels_sln\bin\Debug\net10.0-windows\Solar Panels_sln.runtimeconfig.json
+C:\C#\Solar Panels_sln\Solar Panels_sln\bin\Debug\net10.0-windows\Solar Panels_sln.dll
+C:\C#\Solar Panels_sln\Solar Panels_sln\bin\Debug\net10.0-windows\Solar Panels_sln.pdb
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\MainWindow.baml
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\App.g.cs
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\Solar Panels_sln_MarkupCompile.cache
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\Solar Panels_sln.g.resources
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\Solar Panels_sln.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\Solar Panels_sln.AssemblyInfoInputs.cache
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\Solar Panels_sln.AssemblyInfo.cs
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\Solar Panels_sln.csproj.CoreCompileInputs.cache
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\Solar Panels_sln.dll
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\refint\Solar Panels_sln.dll
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\Solar Panels_sln.pdb
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\Solar Panels_sln.genruntimeconfig.cache
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\ref\Solar Panels_sln.dll
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\AddPanelWindow.baml
+C:\C#\Solar Panels_sln\Solar Panels_sln\obj\Debug\net10.0-windows\AddPanelWindow.g.cs

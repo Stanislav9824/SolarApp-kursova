@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>Solar_Panels_sln</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Include icon as a Resource so pack URIs can locate it -->
+    <Resource Include="Resources\icon.ico" />
+    <Resource Include="Resources\map.png" />
+    <Resource Include="Resources\solar_panel.png" />
+  </ItemGroup>
+
+</Project>
